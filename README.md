@@ -8,7 +8,7 @@ The goal of this project was to create a clean, professional landing page using 
 
 ## Live Demo
 
-https://your-vercel-link.vercel.app
+https://kern-agency.vercel.app
 
 ---
 
